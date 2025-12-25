@@ -1,0 +1,51 @@
+CREATE TABLE review (
+    review_id INT PRIMARY KEY,
+    product_id INT,
+    review VARCHAR(255),
+    FOREIGN KEY (product_id) REFERENCES products(product_id)
+);
+INSERT INTO review (review_id, product_id, review) VALUES
+(1,1,'Excellent product'),
+(2,2,'Very good'),
+(3,3,'Worth the price'),
+(4,4,'Comfortable'),
+(5,5,'Nice quality'),
+(6,6,'Good fitting'),
+(7,7,'Works well'),
+(8,8,'Good speed'),
+(9,9,'Helpful'),
+(10,10,'Useful'),
+(11,11,'Smooth'),
+(12,12,'Long battery'),
+(13,13,'Nice design'),
+(14,14,'Good keys'),
+(15,15,'Looks premium'),
+(16,16,'Pleasant smell'),
+(17,17,'Strong'),
+(18,18,'Durable'),
+(19,19,'Kids love it'),
+(20,20,'Cute'),
+(21,21,'Good quality'),
+(22,22,'Pure'),
+(23,23,'Sweet'),
+(24,24,'Fine'),
+(25,25,'Clear display'),
+(26,26,'Loud sound'),
+(27,27,'Fast charging'),
+(28,28,'Easy setup'),
+(29,29,'Quick heating'),
+(30,30,'Safe'),
+(31,31,'Stylish'),
+(32,32,'Good leather'),
+(33,33,'Very comfortable'),
+(34,34,'Strong build'),
+(35,35,'Beautiful'),
+(36,36,'Soft fabric'),
+(37,37,'Smooth skin'),
+(38,38,'Fresh'),
+(39,39,'Nice story'),
+(40,40,'Writes well');
+
+
+
+
